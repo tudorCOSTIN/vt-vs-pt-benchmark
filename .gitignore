@@ -1,0 +1,12 @@
+target/
+*.class
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# LaTeX
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
